@@ -80,25 +80,6 @@ Launching a release now creates a real feature in your Flagsmith environment. Yo
 
 ---
 
-## Demo script (for the judges' video)
-
-1. **The problem (20 s).** "A feature that calls an AI model goes to 10,000 users. Errors spike. Someone has to find the cause and turn it off, fast."
-2. **Release Studio (40 s).** Click *Load demo*, then *Run AI safety assessment*. Point to the risk score, the factors, the safeguards, and the staged plan.
-3. **Human approval (20 s).** Open *Approvals*. Show that nothing has changed in Flagsmith yet. Approve. Show the flag appear.
-4. **Gradual rollout (30 s).** In *Live Monitor*, simulate traffic. Show the rollout at 10%. Request the advance to 25%. Approve it.
-5. **Incident (50 s).** Click *Inject failure* on `ai-resume-scoring`. Simulate traffic. The error spike appears. The incident detective names the flag. Click *Ask agent to propose a rollback*.
-6. **Recovery (30 s).** Approve the rollback. Show the flag disabled and the error rate returning to baseline. Open the *Job Portal* tab to show that candidates now get the fallback experience.
-7. **Evidence (20 s).** Open *Audit & Evidence*. Download the evidence pack. Show the exact Flagsmith calls that were made.
-
----
-
-## Judging and submission materials
-
-- `docs/JUDGING_CHECKLIST.md`: how each Track 02 requirement and judging criterion is met, with evidence.
-- `docs/DEMO_VIDEO_SCRIPT.md`: a timed storyboard for the 3-minute video.
-- `docs/PUBLISH.md`: GitHub and Streamlit Community Cloud steps.
-- `docs/SUBMISSION_TEXT.md`: Devpost text draft.
-
 ## Project structure
 
 ```
